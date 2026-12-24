@@ -3,6 +3,8 @@
 
 - 🌱 I’m currently learning **AI**
 
+- LLM, RAG, Semantic Search, MCP, Spring AI, Ollama, AI Agents
+
 - 👯 I’m looking to collaborate on **frontend and backend projects**
 
 - 📝 I regularly write articles on [https://www.linkedin.com/in/dhivakart/](https://www.linkedin.com/in/dhivakart/)
